@@ -1,0 +1,89 @@
+/* src/pages/RecipeDetail.css */
+
+/* Overall page styling */
+.detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 250, 240, 0.9); /* Slightly warm background */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  font-family: 'Georgia', 'Times New Roman', serif; /* more thematic font */
+  color: #333; /* darker text for readability */
+  line-height: 1.6;
+}
+
+/* Image styling */
+.detail-img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 2rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+.detail-img:hover {
+  transform: scale(1.02);
+}
+
+/* Body container */
+.detail-body {
+  width: 100%;
+}
+
+/* Recipe title */
+.detail-body h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  color: #8B0000; /* dark red for a warm cooking vibe */
+  text-align: center;
+}
+
+/* Description */
+.detail-desc {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+/* Buttons */
+.fav-btn {
+  background-color: #FF6347; /* tomato red for cooking theme */
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 2rem;
+}
+.fav-btn:hover {
+  background-color: #FF4500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* Lists */
+.list {
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.list li {
+  margin-bottom: 0.6rem;
+}
+
+/* Headings */
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #8B0000;
+}
